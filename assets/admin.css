@@ -1,0 +1,18 @@
+.egtc-wrap { max-width: 920px; }
+.egtc-actions { margin: 12px 0 16px; }
+.egtc-loading, .egtc-error {
+  padding: 14px; background:#fff; border:1px solid #ccd0d4; border-radius:6px;
+}
+.egtc-table {
+  width:100%; border-collapse: collapse; background:#fff; border:1px solid #ccd0d4; border-radius:6px; overflow:hidden;
+}
+.egtc-table th, .egtc-table td { padding:10px 12px; border-bottom:1px solid #e2e4e7; vertical-align:middle; }
+.egtc-table th { background:#f6f7f7; text-align:left; font-weight:600; }
+.egtc-pill {
+  display:inline-block; padding:2px 8px; font-size:11px; border-radius:999px; background:#f1f5f9; border:1px solid #d8dee4;
+}
+.egtc-code {
+  font-family: ui-monospace, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  cursor: pointer;
+}
+.egtc-code.copied { background:#e7f7ea; border-color:#46b450; }
